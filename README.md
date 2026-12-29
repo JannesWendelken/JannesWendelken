@@ -1,8 +1,9 @@
 # Hi, I'm Jannes
 
-I design macro keyboards in KiCad and write software when something annoys me enough.
+I'm into DIY tech. When something annoys me enough or costs too much, I try to build my own version, whether that's hardware or software.
+
+Some things I've made:
 
 - [SiteDrop](https://github.com/JannesWendelken/SiteDrop): puts a website folder online on a fresh Ubuntu or Debian server
 - [In a Hurry](https://janneswendelken.itch.io/in-a-hurry): my first Unity game. You have 60 seconds to rob a bank.
-- [cubus](https://github.com/JannesWendelken/cubus-macrokeyboard): 4-key macro pad built on the XIAO RP2040
-- [DualBoard](https://github.com/JannesWendelken/DualBoard): cheap 2-key board I designed for Geometry Dash
+- [cubus](https://github.com/JannesWendelken/cubus-macrokeyboard) and [DualBoard](https://github.com/JannesWendelken/DualBoard): small custom keyboards with PCBs I designed myself
